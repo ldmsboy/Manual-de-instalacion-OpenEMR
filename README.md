@@ -3,9 +3,9 @@
 ![GitHub License](https://img.shields.io/badge/license-Open--Source-blue)
 ![Role](https://img.shields.io/badge/Role-Cybersecurity%20Engineer-red)
 
-Este repositorio contiene una guía técnica detallada para la instalación y despliegue de **OpenEMR**, el sistema de gestión de historias clínicas electrónicas (EHR) de código abierto más popular del mundo[cite: 7, 139]. 
+Este repositorio contiene una guía técnica detallada para la instalación y despliegue de **OpenEMR**, el sistema de gestión de historias clínicas electrónicas (EHR) de código abierto más popular del mundo. 
 
-El objetivo de este manual es facilitar la adopción de herramientas digitales en clínicas y hospitales de habla hispana, garantizando una configuración robusta y eficiente[cite: 9, 13].
+El objetivo de este manual es facilitar la adopción de herramientas digitales en clínicas y hospitales de habla hispana, garantizando una configuración robusta y eficiente.
 
 ---
 
@@ -23,7 +23,7 @@ El objetivo de este manual es facilitar la adopción de herramientas digitales e
 ---
 
 ## 🩺 ¿Qué es OpenEMR?
-Es una plataforma diseñada para la gestión de pacientes, citas, prescripciones electrónicas y generación de informes médicos[cite: 8]. [cite_start]Es una herramienta valiosa por su flexibilidad y capacidad de personalización.
+Es una plataforma diseñada para la gestión de pacientes, citas, prescripciones electrónicas y generación de informes médicos. Es una herramienta valiosa por su flexibilidad y capacidad de personalización.
 
 ## 🛠️ Requisitos Previos
 Para este manual se asume el uso de un sistema operativo basado en **Linux/Ubuntu**. Se recomienda el uso de **Visual Studio Code** como entorno de desarrollo debido a su facilidad de interacción.
