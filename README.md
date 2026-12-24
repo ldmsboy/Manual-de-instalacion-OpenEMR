@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Guía Técnica de Despliegue y Aseguramiento de OpenEMR" width="100%" />
+</p>
+
 # 🏥 Manual de Instalación OpenEMR - Comunidad Hispana
 
 ![GitHub License](https://img.shields.io/badge/license-Open--Source-blue)
